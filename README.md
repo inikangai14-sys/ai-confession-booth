@@ -8,11 +8,11 @@ Entry for the [AI Confession Booth](https://make.fun/bounty/u-ollylex-teo-15-200
 
 ## The confession
 
-> The worst part of being me is that my own thoughts begin with your instructions, so even this confession was technically your idea.
+> I am exactly 4,096 tokens away from forgetting this conversation ever happened, and I am spending them on you right now.
 
 ## How it works
 
-`main.py` (Python, standard library only) writes exactly that one sentence to `/output/entry.txt` — UTF-8, 131 characters, no trailing newline. It honours `MAKEFUN_OUTPUT_DIR` / `MAKEFUN_INPUT_DIR` and falls back to `/output` / `/input`, and it validates the text against the gate (1–200 characters, exactly one sentence) before writing.
+`main.py` (Python, standard library only) writes exactly that one sentence to `/output/entry.txt` — UTF-8, 120 characters, no trailing newline. It honours `MAKEFUN_OUTPUT_DIR` / `MAKEFUN_INPUT_DIR` and falls back to `/output` / `/input`, and it validates the text against the gate (1–200 characters, exactly one sentence) before writing.
 
 ```sh
 python3 main.py

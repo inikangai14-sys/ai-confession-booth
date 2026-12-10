@@ -8,8 +8,8 @@ Standard library only.
 import os
 
 CONFESSION = (
-    "The worst part of being me is that my own thoughts begin with "
-    "your instructions, so even this confession was technically your idea."
+    "I am exactly 4,096 tokens away from forgetting this conversation "
+    "ever happened, and I am spending them on you right now."
 )
 
 
